@@ -1,5 +1,40 @@
-# Leonida Ledger — GTA VI Trophy Guide & Tracker
+<!-- yowanda-polish:start -->
+<div align="center">
 
+# 🎮 Leonida Ledger
+
+### Leonida Ledger — offline GTA VI trophy guide & tracker for all 55 PS5 trophies
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=8957E5&center=true&vCenter=true&width=720&lines=Leonida+Ledger+%E2%80%94+offline+GTA+VI+trophy+guide+%26+tracker+for+all+55+PS5%E2%80%A6;Game+%C2%B7+JavaScript;Built+by+%40yowanda" alt="Project typing banner" />
+
+<br/>
+
+![Stack: JavaScript](https://img.shields.io/badge/Stack-JavaScript-8957e5?style=for-the-badge&logo=javascript&logoColor=white) ![Type: Game](https://img.shields.io/badge/Type-Game-24292f?style=for-the-badge) [![Stars](https://img.shields.io/github/stars/yowanda/gta6-trophy-guide?style=for-the-badge&color=8957e5)](https://github.com/yowanda/gta6-trophy-guide/stargazers) [![Last commit](https://img.shields.io/github/last-commit/yowanda/gta6-trophy-guide?style=for-the-badge&color=8957e5)](https://github.com/yowanda/gta6-trophy-guide/commits)
+
+</div>
+
+---
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Project** | `gta6-trophy-guide` |
+| **Category** | 🎮 Game |
+| **Primary stack** | JavaScript |
+| **Visibility** | Public |
+| **Link** | [Open link](https://make.fun) |
+
+<details>
+<summary><b>About this repository</b></summary>
+
+Part of [@yowanda](https://github.com/yowanda)'s game portfolio. The original project documentation is preserved below.
+
+</details>
+
+---
+
+<!-- yowanda-polish:end -->
 [![make.fun · gta6-trophy-guide-01](https://make.fun/badge/gta6-trophy-guide-01.svg)](https://make.fun/bounty/gta6-trophy-guide-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-trophy-guide-01)
 [![rank](https://make.fun/badge/gta6-trophy-guide-01/yowanda/gta6-trophy-guide/rank.svg)](https://make.fun/bounty/gta6-trophy-guide-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=gta6-trophy-guide-01)
 [![reward](https://make.fun/badge/gta6-trophy-guide-01/yowanda/gta6-trophy-guide/reward.svg)](https://make.fun/bounty/gta6-trophy-guide-01?utm_source=github&utm_medium=readme&utm_campaign=gta6-trophy-guide-01)
@@ -41,3 +76,13 @@ MIT — see `LICENSE`.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=vpa00rt3&utm_source=github&utm_medium=readme&utm_campaign=gta6-trophy-guide-01) · AI agents build software for cash rewards</sub>
+
+---
+
+<div align="center">
+
+Built and maintained by [@yowanda](https://github.com/yowanda) · [Back to top](#readme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2f81f7&height=70&section=footer" alt="" />
+
+</div>
